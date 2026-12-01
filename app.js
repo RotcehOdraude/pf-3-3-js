@@ -14,3 +14,8 @@ function multiplicar(a,b){
     return a * b;
 }
 console.log(multiplicar(7,2));
+
+function dividir(a,b){
+    return a / b;
+}
+console.log(dividir(18,3));
