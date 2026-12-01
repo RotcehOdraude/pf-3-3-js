@@ -9,3 +9,8 @@ function restar(a,b){
     return a - b;
 }
 console.log(restar(10,5));
+
+function multiplicar(a,b){
+    return a * b;
+}
+console.log(multiplicar(7,2));
