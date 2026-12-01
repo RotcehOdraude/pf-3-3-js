@@ -32,7 +32,7 @@ function iniciarCalculadora() {
   } else if (operacion == "restar") {
     const resta = restar(num1, num2);
     alert(resta);
-  } else if (operacion == "multipliar") {
+  } else if (operacion == "multiplicar") {
     const mult = multiplicar(num1, num2);
     alert(mult);
   } else if (operacion == "dividir") {
